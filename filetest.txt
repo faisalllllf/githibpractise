@@ -1,1 +1,5 @@
 hello cicd
+shaikfaisalbawaer000@gmail.com
+SMTP_PORT     587
+SMTP_HOST    smtp.gmail.com
+SMTP_PASS     hgqb mrdd rpxs wmtl
